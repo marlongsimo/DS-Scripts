@@ -1,72 +1,52 @@
 [
   {
-    "code": "de250",
-    "label": "DE250",
-    "updatedAt": "2026-12-02T01:21:35.764Z"
-  },
-  {
-    "code": "de251",
-    "label": "DE251",
-    "updatedAt": "2026-12-02T01:21:35.854Z"
-  },
-  {
-    "code": "de252",
-    "label": "DE252",
-    "updatedAt": "2026-12-02T01:21:35.975Z"
-  },
-  {
     "code": "de253",
     "label": "DE253",
-    "updatedAt": "2026-12-02T01:21:36.270Z"
+    "updatedAt": "2026-12-03T06:22:11.885Z"
   },
   {
     "code": "de254",
     "label": "DE254",
-    "updatedAt": "2026-12-02T01:21:36.416Z"
-  },
-  {
-    "code": "de255",
-    "label": "DE255",
-    "updatedAt": "2026-12-02T01:21:36.748Z"
+    "updatedAt": "2026-12-03T06:22:11.985Z"
   },
   {
     "code": "de256",
     "label": "DE256",
-    "updatedAt": "2026-12-02T01:21:37.263Z"
+    "updatedAt": "2026-12-03T06:22:12.486Z"
   },
   {
     "code": "de257",
     "label": "DE257",
-    "updatedAt": "2026-12-02T01:21:37.556Z"
+    "updatedAt": "2026-12-03T06:22:12.795Z"
   },
   {
     "code": "de258",
     "label": "DE258",
-    "updatedAt": "2026-12-02T01:21:37.567Z"
+    "updatedAt": "2026-12-03T06:22:13.009Z"
   },
   {
     "code": "de259",
     "label": "DE259",
-    "updatedAt": "2026-12-02T01:21:37.603Z"
+    "updatedAt": "2026-12-03T06:22:13.253Z"
   },
   {
     "code": "de260",
     "label": "DE260",
-    "updatedAt": "2026-12-02T01:21:37.829Z"
+    "updatedAt": "2026-12-03T06:22:13.399Z"
   },
   {
     "code": "de261",
     "label": "DE261",
-    "updatedAt": "2026-12-02T01:21:38.067Z"
+    "updatedAt": "2026-12-03T06:22:13.763Z"
   },
   {
     "code": "de262",
     "label": "DE262",
-    "updatedAt": "2026-12-02T01:21:38.177Z"
+    "updatedAt": "2026-12-03T06:22:13.847Z"
   },
   {
     "code": "de263",
     "label": "DE263",
-    "updatedAt": "2026-12-02T01:21:38.562Z"
+    "updatedAt": "2026-12-03T06:22:14.233Z"
   }
 ]
